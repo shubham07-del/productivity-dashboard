@@ -826,6 +826,9 @@ header .header2 h4{
         margin-top: 40px;
         padding: 14px;
     }
+    header .header1{
+        width: 60%;
+    }
     header .header1 h1{
         font-size: 7vw;
         opacity: 0.9;
@@ -833,6 +836,9 @@ header .header2 h4{
     header .header1 h2{
         opacity: 0.9;
         font-size: 6vw;
+    }
+    header .header2 h3{
+        font-size: 12px;
     }
     .elem{
         width: 100%;

@@ -247,6 +247,8 @@ var data = null;
 async function weatherApi(city) {
     let response = await fetch(`http://api.weatherapi.com/v1/current.json?key=${apikey}&q=${city}`)
     data = await response.json();
+    console.log(data.current);
+    
     header2Temp.innerHTML = `${data.current.temp_c}°C`;
     header2Condition.innerHTML = `${data.current.condition.text}`
     header2Humidity.innerHTML = `Humidity: ${data.current.humidity}`
