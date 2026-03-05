@@ -94,7 +94,7 @@ section.allElems::-webkit-scrollbar{
     height: 250px;
     margin-bottom: 20px;
     border-radius: 20px;
-    background-image: url(https://images.unsplash.com/photo-1717361279773-b2e7ee713d2e?q=80&w=3869&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
+    background-image: url(https://images.unsplash.com/photo-1563761141-38f17aad6d44?q=80&w=1934&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D);
     background-size: cover;
     background-position: center;
     display: -webkit-box;
@@ -109,36 +109,36 @@ section.allElems::-webkit-scrollbar{
     padding: 40px;
 }
 header .header1 h1{
-    font-size: 70px;
-    color:var(--five);
+    font-size: 4vw;
+    color:#222831;
     font-weight: 700;
     margin-bottom: 10px;
 } 
 header .header1 h2{
-    font-size: 50px;
-    color:var(--five);
+    font-size: 4vw;
+    color:#222831;
     font-weight: 700;
 } 
 header .header1 h3{
-    font-size: 55px;
-    color:var(--five);
+    font-size: 4vw;
+    color:#222831;
     font-weight: 500;
 }
 header .header2 h2{
-    color:var(--five);
-    font-size: 50px;
+    color:#222831;
+    font-size: 6vw;
     font-weight: 700;
     margin-bottom: 10px;
 }
 
 header .header2 h3{
     font-size: 20px;
-    color:var(--five);
+    color:#222831;
     font-weight: 500;
     opacity: 0.8;
 }
 header .header2 h4{
-    color:var(--five);
+    color:#222831;
     font-size: 25px;
     font-weight: 500;
     margin-top: -15px;
@@ -231,10 +231,9 @@ header .header2 h4{
 }
 
 .to-do-fullpage h2{
-    font-size: 100px;
+    font-size: 80px;
     font-weight: 700;
 }
-
 .to-do-fullpage .todo-container{
     height: 80%;
     width: 100%;
@@ -483,7 +482,7 @@ header .header2 h4{
 /* Motivation Page */
 .motivation-content-fullpage{
     width: 100%;
-    height: 80%;
+    height: 100%;
     display: -webkit-box;
     display: -ms-flexbox;
     display: flex;
@@ -499,7 +498,7 @@ header .header2 h4{
     height: 120%;
 }
 .motivational-fullpage .motivation-container{
-    width: 80%;
+    width: 100%;
     height: 300px;
     background-color: var(--sec);
     border-radius: 30px;
@@ -508,7 +507,7 @@ header .header2 h4{
 .motivational-fullpage .motivation-container::after{
     content: '';
     width: 100%;
-    height: 100%;
+    height: fit-content;
     position: absolute;
     border-radius: 30px;
     background-color:var(--tri);
@@ -532,6 +531,7 @@ header .header2 h4{
     right: 5%;
     top: 5%;
     opacity: 0.7;
+    width: 5vw;
 }
 .motivation-1{
     padding: 20px;
@@ -633,7 +633,7 @@ header .header2 h4{
 .goals-fullpage h2{
     color: var(--four);
     margin-bottom: 20px;
-    font-size: 60px;
+    font-size: 9vw;
 }
 
 .back{
@@ -660,7 +660,7 @@ header .header2 h4{
     display: flex;
     gap: 10px;
     margin-bottom: 25px;
-    margin-top: 50px;
+    margin-top: 70px;
 }
 
 .goal-input input {
@@ -670,7 +670,7 @@ header .header2 h4{
     padding: 30px;
     border: none;
     outline: none;
-    border-radius: 10px;
+    border-radius: 20px;
     background: var(--sec);
     color: white;
     font-size: 24px;
@@ -807,3 +807,97 @@ header .header2 h4{
     background: var(--tri);
 }
 
+
+/* Media query for mobile phone */
+@media (max-width:600px) {
+    .nav-in{
+        padding:8px 12px;
+    }
+    .nav-in .theme {
+        padding: 6px 10px;
+    }
+    .nav-in .theme h2{
+        font-size: 14px;
+    }
+    .nav-in h2{
+        font-size:20px ;
+    }
+    .allElems header{
+        margin-top: 40px;
+        padding: 14px;
+    }
+    header .header1 h1{
+        font-size: 7vw;
+        opacity: 0.9;
+    }
+    header .header1 h2{
+        opacity: 0.9;
+        font-size: 6vw;
+    }
+    .elem{
+        width: 100%;
+    }
+    .goal-input{
+        margin-top: 100px;
+    }
+    .goal-input input{
+        width: 10%;
+        font-size: 18px;
+    }
+    .motivation-1 h2{
+        font-size: 1.5rem;
+    }
+    .motivation-2 h1{
+        font-size: 1.3rem;
+        
+    }
+    .motivation-3 h2{
+        font-size: 1rem;
+
+    }
+    .to-do-fullpage h2{
+        font-size: 10vw;
+    }
+    .to-do-fullpage .todo-container .addtask {
+        height: 70%;
+    }
+    .to-do-fullpage .todo-container{
+        flex-direction: column;
+        gap: 10px;
+    }
+    .to-do-fullpage .todo-container .addtask{
+        width: 100%;
+    }
+    .to-do-fullpage .todo-container .alltasks{
+        width: 100%;
+        height: 50%;
+        padding: 20px 10px;
+    }
+    .task{
+        padding: 6px 14px;
+    }
+    .task button {
+        width:60%;
+        font-size: 3vw;
+        padding: 5px 10px;
+    }
+    .task h4{
+        font-size: 6vw;
+    }
+    .daily-planner-fullpage h2{
+        font-size:7vw ;
+    }
+    .daily-planner-fullpage .day-planner{
+        padding: 10px;
+    }
+    .pomodoro-fullpage h2{
+        font-size: 10vw;
+    }
+    .pomo-timer h1{
+        font-size: 25vw;
+    }
+    .pomodoro-fullpage .session{
+        top: 14%;
+        font-size: 20px;
+    }
+}
